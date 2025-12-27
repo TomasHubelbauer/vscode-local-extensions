@@ -33,8 +33,9 @@ selecting Developer: Reload Window.
 You can see the `console.log` statements the extension prints in the developer
 tools of VS Code found under Help > Toggle Developer Tools.
 
-It can also write into the Output pane (it will appear in the dropdown at the
-top right of that pane) if it initializes its own diagnostics channel.
+The extension can also write into the Output pane (it will appear in the picker
+at the top right of that pane) if it initializes its own output channel using
+the VS Code extension API.
 
 The extensions can be written in TypeScript because VS Code now ships with a
 Node version that supports TypeScript out of the box.
